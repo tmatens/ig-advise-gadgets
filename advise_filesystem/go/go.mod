@@ -4,7 +4,7 @@ go 1.26.0
 
 // Out-of-tree build (this repo): pin the Inspektor Gadget module that provides
 // wasmapi/go. Keep in lockstep with the repo-root IG_VERSION file.
-require github.com/inspektor-gadget/inspektor-gadget v0.58.0
+require github.com/inspektor-gadget/inspektor-gadget v0.58.1
 
 // If/when this gadget is upstreamed into the inspektor-gadget tree,
 // the other gadgets use `module main` with an in-tree replace directive:
